@@ -11,3 +11,5 @@
 * [Database Setup](https://github.com/McNative/McNative/wiki/Storage-Configuration)
 * [BML Setup](https://github.com/McNative/McNative/wiki/Basic-Message-Language)
 
+### For Developers
+* [Architecture](https://github.com/McNative/McNative/wiki/Architecture)
