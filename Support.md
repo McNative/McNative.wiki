@@ -1,5 +1,5 @@
 ### Introduction
-DKBans support is offered by our community via Discord, all supporter are doing this voluntary and answer as soon as possible.
+McNative support is offered by our community via Discord, all supporter are doing this voluntary and answer as soon as possible.
 
 Before you ask, please try to solve the problem with the help of this wiki.
 
