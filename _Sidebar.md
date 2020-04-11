@@ -5,7 +5,7 @@
 * [License](https://github.com/McNative/McNative/blob/master/LICENSE)
 
 ### For Administrators 
-* [Configuration (config.yml)]()
+* [Configuration]()
   * [Bukkit](https://github.com/McNative/McNative/wiki/McNative-Bukkit-Configuration)
   * [BungeeCord](https://github.com/McNative/McNative/wiki/McNative-BungeeCord-Configuration)
 * [Database Setup](https://github.com/McNative/McNative/wiki/Storage-Configuration)
