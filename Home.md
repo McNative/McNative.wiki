@@ -10,7 +10,8 @@ Before you ask, please try to solve the problem with the help of this wiki.
 
 [![Join DKPlugins Discord](https://discordapp.com/api/guilds/513441444959223809/embed.png?style=banner2)](https://discord.gg/PawBsVy)
 
-###For Administrators
+### For Administrator
+
 The following guides help you as administrator to configure McNative and setup on your own server or network. 
 * [Configuration]()
   * [Bukkit](https://github.com/McNative/McNative/wiki/McNative-Bukkit-Configuration)
@@ -18,7 +19,7 @@ The following guides help you as administrator to configure McNative and setup o
 * [Database Setup](https://github.com/McNative/McNative/wiki/Storage-Configuration)
 * [BML Setup](https://github.com/McNative/McNative/wiki/Basic-Message-Language)
 
-###For Developers
+### For Developers
 McNative is currently in alpha state and only be used in the new DKPlugins projects. 
 McNative for developers will be released in stable state (Q3).
 
