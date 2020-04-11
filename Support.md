@@ -11,4 +11,4 @@ Before you create a bug report, make sure it is not a configuration issue. If yo
 
 
 ## Suggestions
-You can makge suggestions in the future, McNative is currently not in a stable state and we cannot integrate your ideas.
+You can make suggestions in the future, McNative is currently not in a stable state and we cannot integrate your ideas.
