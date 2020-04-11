@@ -1,5 +1,5 @@
 ### Introduction
-McNative is an extensive Minecraft server framework. It combines proxy and service together. McNative is fully 
+McNative is an extensive Minecraft server framework. It combines proxy and service together. It is fully 
 integrated on the bukkit, spigot and bungeecord server runtime. Here you will find a complete documentation how to install
 , setup and build your own project based on McNative. Are you ready to start building on McNative? Click below.
 
