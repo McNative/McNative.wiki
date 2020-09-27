@@ -11,7 +11,7 @@ As you can see in the figure, the rollout server installed on your server talks 
 The rollout server will then download and cache the configured resources. 
 Your game and proxy servers will contact your rollout server to get the configured resource version.
 
-@Todo image
+![McNative Architecture](https://raw.githubusercontent.com/McNative/McNative/master/images/rollout-server-architecture.png)
 
 ## Do I need a rollout server?
 This question is very important and should be decided carefully. First we need to look at your server size and your goals with the server. 
