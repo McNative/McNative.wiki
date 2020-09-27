@@ -1,5 +1,3 @@
-This page describes all configuration options of the default McNative Bukkit configuration in the McNative folder.
-
 @Todo Write introduction
 
 ## Advantages
