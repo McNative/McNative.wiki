@@ -61,9 +61,9 @@ drivers:
   default: 
     driver: 'net.pretronic.databasequery.mongodb.driver.MongoDBDatabaseDriver'
     name: 'MongoDB'
-    connectionString: 'YOUR STRING'
+    connectionString: 'YOUR MONGODB STRING'
     username: 'root'
-    password: ''
+    password: 'masked'
 ```
 
 ***
