@@ -37,9 +37,9 @@ drivers:
 We recommend for all servers and networks to use a remote sql database. The following example shows 
 how to use a mysql database, we also support MariaDB, PostgreSQL and MsSQL.
 
-If you are running MariaDB use `MariaDB` as `dialectName`.
-If you are running PostgreSQL use `PostgreSQL` as `dialectName`.
-If you are running MsSQL use `MsSQL` as `dialectName`.
+If you are running MariaDB use `MariaDB` as `dialectName`. <br />
+If you are running PostgreSQL use `PostgreSQL` as `dialectName`. <br />
+If you are running MsSQL use `MsSQL` as `dialectName`. <br />
 ```
 drivers: 
   default: 
