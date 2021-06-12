@@ -33,11 +33,13 @@ drivers:
     dialectName: 'H2Portable'
 ```
 
-#### MySQL / MariaDB
+#### MySQL, MariaDB, PostgreSQL, MsSQL
 We recommend for all servers and networks to use a remote sql database. The following example shows 
-how to use a mysql database.
+how to use a mysql database, we also support MariaDB, PostgreSQL and MsSQL.
 
-If you are running MariaDB you can use `MariaDB` as `dialectName`.
+If you are running MariaDB use `MariaDB` as `dialectName`.
+If you are running PostgreSQL use `PostgreSQL` as `dialectName`.
+If you are running MsSQL use `MsSQL` as `dialectName`.
 ```
 drivers: 
   default: 
@@ -47,6 +49,21 @@ drivers:
     driver: 'net.pretronic.databasequery.sql.driver.SQLDatabaseDriver'
     name: 'MySQL'
     dialectName: 'MySQL'
+```
+
+
+
+#### MongoDB
+MongoDB is another alternative to use with McNative, but we always recommend using a relational database such as MariaDB or PostgreSQL, as all plugins are designed for this type of database and offer better performance for this use case. Also, use MongoDB only if you are experienced in it.
+
+```
+drivers: 
+  default: 
+    driver: 'net.pretronic.databasequery.mongodb.driver.MongoDBDatabaseDriver'
+    name: 'MongoDB'
+    connectionString: 'YOUR STRING'
+    username: 'root'
+    password: ''
 ```
 
 ***
