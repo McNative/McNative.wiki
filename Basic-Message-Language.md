@@ -51,8 +51,8 @@ Action texts can be used for creating interactive messages with a click or hover
 
 ```yaml
 messages:
-  mcnative.info: 'Hi {player}, [&7Checkout &6McNative;&aMcNative is very cool](https://pretronic.net)'
-  mcnative.help: 'Hi {player}, [&7Click for help](run://help)'
+  mcnative.info: 'Hi {player}, ![&7Checkout &6McNative;&aMcNative is very cool](https://pretronic.net)'
+  mcnative.help: 'Hi {player}, ![&7Click for help](run://help)'
 ```
 
 ***
